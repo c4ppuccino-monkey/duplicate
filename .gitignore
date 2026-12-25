@@ -1,0 +1,16 @@
+.build/
+bin/
+obj/
+node_modules/
+.angular/
+dist/
+TestResults/
+*.user
+*.local.json
+*.csv
+.env
+release/
+.vs/
+*.zip
+.env.*
+appsettings.*.json
