@@ -8,7 +8,7 @@ Clone the repository or extract the source ZIP. Open a terminal in the folder co
 
 | Goal | Start here |
 | --- | --- |
-| Windows with PowerShell | [Install SQL Server Express LocalDB, migrate and launch](docs/windows.md) |
+| Windows with PowerShell | [Run with an existing SQL Server instance](docs/windows.md) |
 | Linux with Bash | [Run a folder scan without SQL](#local-only-quick-start) or [set up SQL Server on Ubuntu](#linux-setup-with-sql-server) |
 | Amazon S3 on either system | [Grant read-only access, sign in and set the bucket and region](docs/aws.md) |
 | Publish the source | [Upload to a new GitHub repository](docs/github.md) |
