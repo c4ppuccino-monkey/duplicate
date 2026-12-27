@@ -1,0 +1,55 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f4f7f9; color: #192d43; font: 16px/1.55 system-ui, sans-serif }
+nav, main { width: min(100% - 32px, 980px); margin: auto }
+header { background: #142d43 }
+nav { display: flex; align-items: center; flex-wrap: wrap; gap: 1.4rem; color: white }
+nav strong { margin-right: auto; font-size: 1.2rem }
+.mark { color: #6ddcc9 }
+a { padding: 1.25rem 0; color: #dce6f1; text-decoration: none; border-bottom: 3px solid transparent }
+a.active { color: white; border-color: #6ddcc9 }
+main { padding: 2rem 0 5rem; overflow-wrap: anywhere }
+h1, h2 { line-height: 1.2; letter-spacing: -.03em; margin-bottom: .5rem }
+h2, legend { font-weight: 700; font-size: 1.22rem }
+p { margin: .6rem 0 1.3rem }
+section, article, details, aside { margin: .8rem 0; border-radius: 12px; padding: 1.25rem; background: white; border: 1px solid #dbe4ea }
+aside { background: #fff6df; border-color: #ebb55e; color: #613d06 }
+fieldset { border: 0; padding: 0; min-width: 0 }
+label { display: block; margin: .8rem 0; font-weight: 550 }
+input, button { font: inherit; max-width: 100%; accent-color: #00746a }
+input[type=text], input[type=file] { display: block; padding: .6rem; border-radius: 6px; border: 1px solid #9faebe; width: 100%; margin-top: .35rem }
+input[type=checkbox] { width: 18px; height: 18px; vertical-align: middle; margin-right: .4rem }
+button { cursor: pointer; background: #006d63; border: 1px solid #006d63; color: white; border-radius: 7px; padding: .55rem 1rem; margin: .35rem .35rem .35rem 0; font-weight: 600 }
+button.secondary { background: white; color: #006d63 }
+button:disabled { opacity: .5; cursor: default }
+:focus-visible { outline: 3px solid #4388ef; outline-offset: 3px }
+code { display: block; white-space: pre-wrap; user-select: all; padding: .45rem 0; color: #36546b }
+summary { cursor: pointer; font-weight: 600 }
+details[open] summary { margin-bottom: 1rem }
+.metrics { display: grid; grid-template-columns: repeat(auto-fit,minmax(185px,1fr)); gap: .6rem }
+.metrics strong { display: block; font-size: 1.6rem; color: #006d63 }
+@media (max-width: 550px) { nav { gap: .8rem; font-size: .86rem } nav strong { width: 100%; padding-top: 1rem } a { padding: .55rem 0 } }
+.counts { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums }
+.counts th, .counts td { padding: .45rem; border-bottom: 1px solid #dbe4ea; text-align: right }
+.counts th:first-child { text-align: left; overflow-wrap: anywhere }
+.counts th:not(:first-child), .counts td { width: 1%; white-space: nowrap; padding-inline: clamp(.4rem, 2vw, 1.25rem) }
+.counts code { font-weight: 400; padding: 0 }
+.counts td:last-child { font-weight: 700; color: #006d63 }
+.counts thead { background: #f4f7f9 }
+.modes, .source-row { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: end }
+.modes label { margin: .5rem 0 }
+.source-row { border-top: 1px solid #dbe4ea; padding: .75rem 0 }
+.source-row label { flex: 1 1 15rem; min-width: 0; margin: 0 }
+.source-row button { margin: 0 }
+.live { margin-top: .8rem; font-variant-numeric: tabular-nums }
+.live progress { display: block; width: 100%; accent-color: #00746a; margin-bottom: .5rem }
+.charts, .filters { display: grid; gap: .85rem; grid-template-columns: repeat(auto-fit,minmax(min(100%, 265px),1fr)) }
+.charts article, .filters label { margin: 0 }
+.charts h3 { margin: 0 0 .8rem; font-size: 1.05rem }
+.bar-label { display: flex; justify-content: space-between; gap: .5rem; font-size: .9rem }
+.bar-label strong { flex-shrink: 0; font-variant-numeric: tabular-nums }
+.track { margin: .25rem 0 .8rem; height: .55rem; border-radius: 6px; background: #edf2f6; overflow: hidden }
+.track div { height: 100%; background: #00746a }
+.charts article:nth-child(even) .track div { background: #3a69a1 }
+.filters { margin-bottom: 1rem; align-items: center }
+.filters input[type=number], .filters select { font: inherit; display: block; width: 100%; padding: .6rem; border: 1px solid #9faebe; border-radius: 6px; margin-top: .35rem; background: white }
+a.console { color: #006d63; padding: .4rem 0; display: inline-block; text-decoration: underline }
